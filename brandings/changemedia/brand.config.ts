@@ -161,6 +161,9 @@ export default defineBranding({
       dataPrivacy: {
         externalLink: { url: 'https://changemedia.club/datenschutz', target: '_self' },
       },
+      faq: {
+        externalLink: { url: 'https://changemedia.club/category/tutorials', target: '_blank' },
+      },
       support: { externalLink: { url: 'https://changemedia.club/impressum', target: '_self' } },
     },
     // changemedia drops Code of Conduct from the footer and puts privacy before the terms.
