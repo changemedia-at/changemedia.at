@@ -118,6 +118,7 @@ export default defineBranding({
   },
   theme: {
     // Was metadata.THEME_COLOR — the browser-chrome / PWA colour is now the `color-primary` token.
+    colorScheme: 'light dark',
   },
   logos: {
     headerPath: 'assets/logo-horizontal.svg',
@@ -126,10 +127,30 @@ export default defineBranding({
     welcomePath: 'assets/logo-squared.svg',
     logoutPath: 'assets/logo-squared.svg',
     passwordResetPath: 'assets/logo-squared.svg',
+    // The logos of a theme. A place without one takes the plain logo above. The e-mails use the light
+    // welcome logo.
+    light: {
+      headerPath: 'assets/logo-horizontal.svg',
+      headerMobilePath: 'assets/logo-horizontal.svg',
+      signupPath: 'assets/logo-squared.svg',
+      welcomePath: 'assets/logo-squared.svg',
+      logoutPath: 'assets/logo-squared.svg',
+      passwordResetPath: 'assets/logo-squared.svg',
+    },
+    dark: {
+      headerPath: 'assets/logo-horizontal-dark.svg',
+      headerMobilePath: 'assets/logo-horizontal-dark.svg',
+      signupPath: 'assets/logo-squared-dark.svg',
+      welcomePath: 'assets/logo-squared-dark.svg',
+      logoutPath: 'assets/logo-squared-dark.svg',
+      passwordResetPath: 'assets/logo-squared-dark.svg',
+    },
   },
   headerMenu: {
     customButton: {
       iconPath: 'assets/kofi_symbol.svg',
+      light: { iconPath: 'assets/kofi_symbol.svg' },
+      dark: { iconPath: 'assets/kofi_symbol-dark.svg' },
       iconWidth: '28px',
       iconAltText: 'Kofi Symbol',
       toolTipIdent: 'changemediaRebranding.header.membershipFeeToolTip',
